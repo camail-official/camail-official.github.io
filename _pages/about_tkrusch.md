@@ -1,30 +1,12 @@
-<head>
-  <style>
-    /* default / laptop */
-    ul.flex-indent {
-      margin-left: 10rem;
-      padding-left: 10rem;
-    }
-
-    /* phones & small tablets */
-    @media (max-width: 600px) {
-      ul.flex-indent {
-        margin-left: 1rem;
-        padding-left: 1rem;
-      }
-    }
-  </style>
-</head>
-
-
 ### <a href="/konstantin-rusch/">T. Konstantin Rusch</a>
-<ul class="flex-indent">
-<li>Faculty at MPI and ELLIS since 2025</li>
-<li>Scientific Advisor at Liquid AI since 2025</li>
-  <li>Postdoctoral researcher at MIT CSAIL from 2024 - 2025</li>
-  <li>PhD in Applied Mathematics from ETH Zurich</li>
-<br>
- <a href="https://scholar.google.de/citations?user=9LajlSsAAAAJ&hl=en"
-     target="_blank" rel="noopener"><strong>Google Scholar</strong></a>
-     &nbsp;·&nbsp;
-  <a href="mailto:tkrusch@tue.ellis.eu"><strong>Email</strong></a>
+
+<p class="member-role">Faculty at MPI and ELLIS <span class="detail">· since 2025</span></p>
+<p class="member-role">Scientific Advisor at Liquid AI <span class="detail">· since 2025</span></p>
+<ul class="member-background">
+  <li>Postdoctoral Researcher, MIT CSAIL (2024–2025)</li>
+  <li>PhD in Applied Mathematics, ETH Zurich</li>
+</ul>
+<div class="member-links">
+  <a href="https://scholar.google.de/citations?user=9LajlSsAAAAJ&hl=en" target="_blank" rel="noopener" title="Google Scholar" aria-label="Google Scholar"><i class="ai ai-google-scholar"></i></a>
+  <a href="mailto:tkrusch@tue.ellis.eu" title="Email" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+</div>

@@ -1,19 +1,4 @@
-<head>
-  <style>
-    /* default / laptop */
-    ul.flex-indent {
-      margin-left: 10rem;
-      padding-left: 10rem;
-    }
-
-    /* phones & small tablets */
-    @media (max-width: 600px) {
-      ul.flex-indent {
-        margin-left: 1rem;
-        padding-left: 1rem;
-      }
-    }
-
+<style>
     /* "currently interning at ..." badge */
     .internship-badge {
       display: inline-flex;
@@ -65,16 +50,16 @@
     @media (prefers-reduced-motion: reduce) {
       .internship-badge .pulse { animation: none; }
     }
-  </style>
-</head>
-
+</style>
 
 ### <a href="https://phnazari.github.io/">Philipp Nazari</a>
+
+<p class="member-role">CLS PhD Student <span class="detail">· joint ETH Zurich & MPI PhD program</span> <span class="detail">· since 2025</span></p>
 <a class="internship-badge" href="https://research.google/" target="_blank" rel="noopener"><span class="pulse"></span><span class="label">Now</span><span>Research Intern at <strong>Google Research</strong></span><span class="dates">Nov 2026 – Feb 2027</span></a>
-<ul class="flex-indent">
-<li>CLS PhD Student (joined ETH Zurich & MPI PhD program) since 2025</li>
-  <li>MSc in Mathematics from ETH Zurich</li>
-  <li>Double BSc in mathematics and physics from the University of Heidelberg</li>
-<br>
- <a href="https://scholar.google.de/citations?user=SScvNLcAAAAJ&hl=en"
-     target="_blank" rel="noopener"><strong>Google Scholar</strong></a>
+<ul class="member-background">
+  <li>MSc in Mathematics, ETH Zurich</li>
+  <li>Double BSc in Mathematics and Physics, University of Heidelberg</li>
+</ul>
+<div class="member-links">
+  <a href="https://scholar.google.de/citations?user=SScvNLcAAAAJ&hl=en" target="_blank" rel="noopener" title="Google Scholar" aria-label="Google Scholar"><i class="ai ai-google-scholar"></i></a>
+</div>

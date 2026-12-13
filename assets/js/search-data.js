@@ -37,7 +37,7 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/talks/";
           },
-        },{id: "news-papers-accepted-at-neurips-2026-our-lab-will-present-3-full-papers-at-neurips-2026-on-stable-and-adaptive-deep-looped-transformers-fixed-point-reasoners-calibration-free-bit-allocation-for-moe-quantization-alphaq-and-a-benchmark-for-scientific-time-series-phyts",
-          title: 'Papers accepted at NeurIPS 2026: Our lab will present 3 full papers at...',
+        },{id: "news-3-papers-accepted-at-neurips-2026-our-lab-will-present-3-full-papers-at-neurips-2026-on-stable-and-adaptive-deep-looped-transformers-fixed-point-reasoners-calibration-free-bit-allocation-for-moe-quantization-alphaq-and-a-benchmark-for-scientific-time-series-phyts",
+          title: '3 Papers accepted at NeurIPS 2026: Our lab will present 3 full papers...',
           description: "",
           section: "News",},];
