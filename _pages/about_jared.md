@@ -1,4 +1,5 @@
 <ul>
+    <li>Faissal Izermine (research intern, from ENS Paris-Saclay, 2026)</li>
     <li>Öykü Yağmur (research intern, CaCTüS program, 2026)</li>
     <li>Neehal Tumma (visiting PhD student, from MIT, 2026)</li>
     <li>Francesco Ruscio (research intern, from ETH Zurich, 2025-2026; onto PhD at Aithyra)</li>

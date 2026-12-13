@@ -1,27 +1,10 @@
-<head>
-  <style>
-    /* default / laptop */
-    ul.flex-indent {
-      margin-left: 10rem;
-      padding-left: 10rem;
-    }
-
-    /* phones & small tablets */
-    @media (max-width: 600px) {
-      ul.flex-indent {
-        margin-left: 1rem;
-        padding-left: 1rem;
-      }
-    }
-  </style>
-</head>
-
-
 ### <a href="https://shlomolibo.github.io/">Shlomo Libo Feigin</a>
-<ul class="flex-indent">
-<li>PhD Student since 2025 (Coadvisor: Thomas Hofmann, ETH Zurich)</li>
-<li>MSc in Computer Science from TU Munich</li>
-<li>BSc in Computer Science from Tel Aviv University</li>
-<br>
- <a href="https://scholar.google.de/citations?user=DqmsRiIAAAAJ&hl=en&oi=sra"
-     target="_blank" rel="noopener"><strong>Google Scholar</strong></a>
+
+<p class="member-role">CLS PhD Student <span class="detail">· joint ETH Zurich & MPI PhD program</span> <span class="detail">· since 2025</span></p>
+<ul class="member-background">
+  <li>MSc in Computer Science, TU Munich</li>
+  <li>BSc in Computer Science, Tel Aviv University</li>
+</ul>
+<div class="member-links">
+  <a href="https://scholar.google.de/citations?user=DqmsRiIAAAAJ&hl=en&oi=sra" target="_blank" rel="noopener" title="Google Scholar" aria-label="Google Scholar"><i class="ai ai-google-scholar"></i></a>
+</div>

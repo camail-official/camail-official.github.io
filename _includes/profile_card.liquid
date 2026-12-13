@@ -29,6 +29,6 @@
 <div class="clearfix">
   {%- if include.content -%}
     {%- capture profile_md -%}{% include_relative {{ include.content }} %}{%- endcapture -%}
-    {{ profile_md | markdownify }}
+    <div class="member-bio">{{ profile_md | markdownify }}</div>
   {%- endif -%}
 </div>

@@ -32,6 +32,42 @@ nav_order: 5
     height: 100%;
     border: 0;
   }
+  /* Talks whose host does not allow embedding: linked thumbnail with a play button */
+  .talk-embed a.talk-thumb {
+    position: absolute;
+    inset: 0;
+    display: block;
+  }
+  .talk-embed a.talk-thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.25s ease;
+  }
+  .talk-embed a.talk-thumb:hover img {
+    transform: scale(1.02);
+  }
+  .talk-embed a.talk-thumb::after {
+    content: "\25B6";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 4.2rem;
+    height: 4.2rem;
+    padding-left: 0.3rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: rgba(0, 0, 0, 0.6);
+    color: #fff;
+    font-size: 1.6rem;
+    transition: background 0.2s ease;
+  }
+  .talk-embed a.talk-thumb:hover::after {
+    background: rgba(0, 0, 0, 0.8);
+  }
   .talk-title {
     font-size: 1.15rem;
     font-weight: 600;
@@ -53,6 +89,16 @@ nav_order: 5
 
   <div class="talk-item">
     <div class="talk-embed">
+      <a class="talk-thumb" href="https://slideslive.com/39084309/on-state-reduction-in-linear-attention" target="_blank" rel="noopener" aria-label="Watch On State Reduction in Linear Attention on SlidesLive">
+        <img src="{{ '/assets/img/talks/icml2026_state_reduction_linear_attention.jpg' | relative_url }}" alt="Philipp Nazari presenting On State Reduction in Linear Attention at ICML 2026" loading="lazy">
+      </a>
+    </div>
+    <p class="talk-title"><a href="https://slideslive.com/39084309/on-state-reduction-in-linear-attention">On State Reduction in Linear Attention</a></p>
+    <p class="talk-meta">Philipp Nazari &middot; ICML 2026 AdaptFM Workshop (Oral) &middot; July 6, 2026</p>
+  </div>
+
+  <div class="talk-item">
+    <div class="talk-embed">
       <iframe src="https://www.youtube-nocookie.com/embed/KsUOxrS5rEA" title="On the State Reduction of State Space Models" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
     </div>
     <p class="talk-title"><a href="https://www.youtube.com/watch?v=KsUOxrS5rEA">On the State Reduction of State Space Models</a></p>
@@ -65,6 +111,16 @@ nav_order: 5
     </div>
     <p class="talk-title"><a href="https://www.youtube.com/watch?v=lZvpqvM0t1I">Symbiosis of Physics and Artificial Intelligence</a></p>
     <p class="talk-meta">T. Konstantin Rusch &middot; IAIFI &amp; CSAIL Colloquium &middot; November 22, 2025</p>
+  </div>
+
+  <div class="talk-item">
+    <div class="talk-embed">
+      <a class="talk-thumb" href="https://slideslive.com/39036726/oscillatory-statespace-models" target="_blank" rel="noopener" aria-label="Watch Oscillatory State-Space Models on SlidesLive">
+        <img src="{{ '/assets/img/talks/iclr2025_oscillatory_ssm.jpg' | relative_url }}" alt="T. Konstantin Rusch presenting Oscillatory State-Space Models at ICLR 2025" loading="lazy">
+      </a>
+    </div>
+    <p class="talk-title"><a href="https://slideslive.com/39036726/oscillatory-statespace-models">Oscillatory State-Space Models</a></p>
+    <p class="talk-meta">T. Konstantin Rusch &middot; ICLR 2025 (Oral) &middot; April 25, 2025</p>
   </div>
 
   <div class="talk-item">

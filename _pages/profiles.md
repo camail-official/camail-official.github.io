@@ -29,11 +29,6 @@ profiles:
     image_circular: false
   - category: Visiting Students
     align: left
-    image: faissal_headshot.jpg
-    content: about_faissal.md
-    image_circular: false
-  - category: Visiting Students
-    align: left
     image: Zihan_photo.png
     content: about_zihan.md
     image_circular: false
